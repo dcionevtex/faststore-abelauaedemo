@@ -1155,10 +1155,10 @@
   dependencies:
     fast-deep-equal "^3.1.3"
 
-"@faststore/api@^3.93.0":
-  version "3.93.0"
-  resolved "https://registry.yarnpkg.com/@faststore/api/-/api-3.93.0.tgz#00978a483d05b4811a884fe0d40ef8293e353861"
-  integrity sha512-KVDbphSnuq+o/0k8uhQ5+WXZZWsnCr7Tp8hMzbH1wqIz2j1Gu3DuJhblqUkM7UH1GNxu65v81fSRI4FE9KfTAg==
+"@faststore/api@3.95.0":
+  version "3.95.0"
+  resolved "https://registry.yarnpkg.com/@faststore/api/-/api-3.95.0.tgz#ae50b35b5cad40d3babe55294b89f995c8412344"
+  integrity sha512-1LMYWO/uxBB/hWELP1HChCrIA5AVUJT3gTgHZmg0s2qgwYrFf6xkew7EZ/yifTrm8/B+0+j/X/P4cTMr/OQRVA==
   dependencies:
     "@graphql-tools/load-files" "^7.0.0"
     "@graphql-tools/schema" "^9.0.0"
@@ -1171,13 +1171,13 @@
     p-limit "^3.1.0"
     sanitize-html "^2.11.0"
 
-"@faststore/cli@3.93.0":
-  version "3.93.0"
-  resolved "https://registry.yarnpkg.com/@faststore/cli/-/cli-3.93.0.tgz#671ad9925b690001f2e9fd381df789fb7433fd52"
-  integrity sha512-AKKy3zpJBzAax1FDwCSdnJfB3LJzq3BOGJgQNF1pUBhGWWjV/79jU3LuAJcOkqcfpRCUvxzhEmRIwRBGeeOJgw==
+"@faststore/cli@3.95.0":
+  version "3.95.0"
+  resolved "https://registry.yarnpkg.com/@faststore/cli/-/cli-3.95.0.tgz#729c973ae3c777e13d23844f47766883d5b9fb80"
+  integrity sha512-EE3HveRGV0QWi7KFeX+Qb6T38jFCLjMkG7sVkdXdp4GoJAhSDvl91bhyQEpqA6zaVo8gP/LtP+IdwhU4oDohgA==
   dependencies:
     "@antfu/ni" "^0.21.12"
-    "@faststore/core" "^3.93.0"
+    "@faststore/core" "^3.95.0"
     "@inquirer/prompts" "^5.1.2"
     "@oclif/core" "^1.16.4"
     "@oclif/plugin-help" "^5"
@@ -1190,19 +1190,19 @@
     ora "5.4.1"
     path "^0.12.7"
 
-"@faststore/components@^3.93.0":
-  version "3.93.0"
-  resolved "https://registry.yarnpkg.com/@faststore/components/-/components-3.93.0.tgz#fcc033820e6f819051b388e81b1b2d00f374a056"
-  integrity sha512-shAI9F6G27WBd77odJ3Lh/dlRbjkIPObcAfKa/TZ2iWWKznCvZFwt/Ua5g1OTBkifCbMooIkkeM0w+o7pqJHGQ==
+"@faststore/components@^3.95.0":
+  version "3.95.0"
+  resolved "https://registry.yarnpkg.com/@faststore/components/-/components-3.95.0.tgz#39fa1589f399285953b8cd4d3874c69a8e2a3dd3"
+  integrity sha512-Pke5NLZNedNklFvABGyGfv+qW9juSqGkbDqMfqKqgFUQY5ECFKXPdDAeLDJoAtRWYPoGR9TOwwE34VQc7ACmnA==
   dependencies:
     react-intersection-observer "^8.32.5"
     react-swipeable "^7.0.0"
     tabbable "^5.2.1"
 
-"@faststore/core@^3.93.0":
-  version "3.93.0"
-  resolved "https://registry.yarnpkg.com/@faststore/core/-/core-3.93.0.tgz#d8750377ebd3686a0bdd881539a0be3fb05f34bb"
-  integrity sha512-gux325ZNNbIpbhqWJ2UwXHnrf0IHO9Rfe0tAvryRvjy0QnTBe6dPuWdWF8SbnW/H9axQxKifRIp4MxJMqZAkIQ==
+"@faststore/core@^3.95.0":
+  version "3.95.0"
+  resolved "https://registry.yarnpkg.com/@faststore/core/-/core-3.95.0.tgz#a4b01b60caa679f21bbd51c1f309c69d1178af5e"
+  integrity sha512-efUOHCuAv8h6YsE0cUvMzpYc8gHtNNSYxGoalBnlL9IodlaDJqOfMkGx7VsSx+7ZOKMWlaDfn+RySC+zlRFurA==
   dependencies:
     "@antfu/ni" "^0.21.12"
     "@builder.io/partytown" "^0.6.1"
@@ -1210,11 +1210,11 @@
     "@envelop/graphql-jit" "^8.0.3"
     "@envelop/parser-cache" "^6.0.2"
     "@envelop/validation-cache" "^6.0.2"
-    "@faststore/api" "^3.93.0"
-    "@faststore/graphql-utils" "^3.93.0"
-    "@faststore/lighthouse" "^3.93.0"
-    "@faststore/sdk" "^3.93.0"
-    "@faststore/ui" "^3.93.0"
+    "@faststore/api" "3.95.0"
+    "@faststore/graphql-utils" "^3.95.0"
+    "@faststore/lighthouse" "3.95.0"
+    "@faststore/sdk" "3.95.0"
+    "@faststore/ui" "3.95.0"
     "@graphql-codegen/cli" "5.0.2"
     "@graphql-codegen/client-preset" "4.2.6"
     "@graphql-codegen/typescript" "4.0.7"
@@ -1261,32 +1261,32 @@
     swr "^2.2.5"
     tsx "^4.6.2"
 
-"@faststore/graphql-utils@^3.93.0":
-  version "3.93.0"
-  resolved "https://registry.yarnpkg.com/@faststore/graphql-utils/-/graphql-utils-3.93.0.tgz#8e5956eb4800e2d0a9c6d00d51ccd3f39af15a8e"
-  integrity sha512-0IXJkzUBEwScMAS42PraoLud7Lbe4FPBDs4V+CKUvGh2upJJUCgzgCAgOyRXW8yO5goSfUdlpMu+bYeMyoVdPw==
+"@faststore/graphql-utils@^3.95.0":
+  version "3.95.0"
+  resolved "https://registry.yarnpkg.com/@faststore/graphql-utils/-/graphql-utils-3.95.0.tgz#a301cb834fc25f939ee54925fc058abb16bff3ec"
+  integrity sha512-hXwC5QRkpErBFRKRkdsQAqc4H/i3nmg9xiDNRSdkYhcD0xu9/dUZnPjYixTxr3msXt4ni1qsJI18UFkBhDazBQ==
 
-"@faststore/lighthouse@^3.93.0":
-  version "3.93.0"
-  resolved "https://registry.yarnpkg.com/@faststore/lighthouse/-/lighthouse-3.93.0.tgz#d30c05e53778bdbf20ac688e8142e8003ff643b4"
-  integrity sha512-3Ef1k7/tcV0HQOaU4veA7Jo6ZjXmqF+5U0Qbd2dPcJujSXSaTiQwptnMBHrsYThQxM6zP3RCD98CJ9Ht9ej9xQ==
+"@faststore/lighthouse@3.95.0":
+  version "3.95.0"
+  resolved "https://registry.yarnpkg.com/@faststore/lighthouse/-/lighthouse-3.95.0.tgz#34fac418d63c9fe53475b1d7f952ccdbefabef15"
+  integrity sha512-Z2Ct7xuq8M5PxxF02fKH4KF8MGE3Ql0iB1r4M1q2U4sZDgtagquM4+95krT16gJB5vVIqW8GaXCzCE6aMs6gKw==
 
-"@faststore/sdk@^3.93.0":
-  version "3.93.0"
-  resolved "https://registry.yarnpkg.com/@faststore/sdk/-/sdk-3.93.0.tgz#c6676e47df05fd962d379e0d86e9cad24f163205"
-  integrity sha512-HeSvxsn47RHyV0LhFefBpvIDI/SR4K/tFO7Bvle0g3LOALyZnxSGF8Er/w4jGVWzLYY4/bMdCsTHb84UatJu4w==
+"@faststore/sdk@3.95.0":
+  version "3.95.0"
+  resolved "https://registry.yarnpkg.com/@faststore/sdk/-/sdk-3.95.0.tgz#ec210393aa974c908de9e6733ac32db3ed0ddbb7"
+  integrity sha512-/m6sQJ0jIEsGb1UNdwzuYJfFCpTdLnvpWLOe9lwSLj4K4gMWIs4q6FcWps+5c3NtzYYbwMXMjc1XxJ5XjrYeRg==
   dependencies:
     "@types/react" "^18.2.42"
     fast-deep-equal "^3.1.3"
     idb-keyval "^5.1.3"
     zustand "^5.0.5"
 
-"@faststore/ui@^3.93.0":
-  version "3.93.0"
-  resolved "https://registry.yarnpkg.com/@faststore/ui/-/ui-3.93.0.tgz#fcac27a10ece37ad825e0864731eaa001ab16ffc"
-  integrity sha512-mb5eFCfNkClo7GI2aLBUD98rw1B081ipAsPwtPJ3O6RxrJYpA8EcFLfSOgo6qDDJD1FQMIc4lb7hQaCTgLHirQ==
+"@faststore/ui@3.95.0":
+  version "3.95.0"
+  resolved "https://registry.yarnpkg.com/@faststore/ui/-/ui-3.95.0.tgz#6577fc043378ff481d9797f7c999a5f619af193d"
+  integrity sha512-XX5yyZ1wDF3zDiATvNx4goZ5DQ4yO+IU4rPoJXpgMacZBFg/7sXf6UxWrAL3iTCwvvClNONriA7ae6issjQT1A==
   dependencies:
-    "@faststore/components" "^3.93.0"
+    "@faststore/components" "^3.95.0"
     include-media "^1.4.10"
     modern-normalize "^1.1.0"
     react-swipeable "^7.0.0"
