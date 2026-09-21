@@ -3,7 +3,7 @@ module.exports = {
   direction: 'rtl',
   seo: {
   "title": "FastStore",
-  "description": "A fast and performant store framework",
+  "description": "A fast and performant store framework!",
   "titleTemplate": "%s | FastStore",
   "author": "FastStore"
 },
